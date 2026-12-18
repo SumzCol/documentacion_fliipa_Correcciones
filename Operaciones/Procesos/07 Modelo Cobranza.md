@@ -8,6 +8,7 @@ Bogotá · 2026 · Documento confidencial
 |---|---|---|---|
 | 1.0 | 09 jul 2026 | María Fernanda Herazo | Creación del modelo y proceso de cobranza B2B. |
 | 1.1 | 12 ago 2026 | Alejandra Suárez | Ajuste de buckets 1 al 5 sin traslape de días y adición de canales de contacto. |
+| 1.2 | 17 dic 2026 | Equipo Tecnología | Horario de envío de las comunicaciones automáticas (Ley 2300): no se envían domingos ni festivos; el mensaje cuyo día exacto cae en esos días se corre al siguiente día hábil. |
 
 ## 1. Objetivo del modelo
 
@@ -29,6 +30,8 @@ La cartera se segmenta en seis estados, cada uno con objetivo y acciones propias
 | Bucket 5 | 120+ días de mora | Radicar la demanda manteniendo la negociación como última alternativa dentro del marco legal. | 1) Definición de cuantía y juzgado. 2) Radicación de demanda. 3) Verificación de datos del deudor. 4) Canal de negociación condicionado. 5) Acuerdos formales solo con pago inicial y compromiso documentado. |
 
 La gestión de cartera se mantiene activa en todos los segmentos mediante llamadas, correos electrónicos y mensajes vía WhatsApp.
+
+**Horario de envío de las comunicaciones automáticas (Ley 2300).** Los recordatorios automáticos de cartera —tanto los de pago anticipado (Welcome, -5, -3, -1, día de pago) como los de mora por WhatsApp y correo— **no se envían los domingos ni los días festivos colombianos**. Cuando el día exacto de un mensaje (por ejemplo el día de pago o un día de mora) cae en domingo o festivo, ese mensaje se envía el **siguiente día hábil**. Si se saltan varios días seguidos (por ejemplo domingo y lunes festivo), todos los mensajes pendientes de esos días se recuperan en el siguiente día hábil. No se recupera un mensaje si para ese momento el cliente ya pagó o la cuota cambió de fecha de vencimiento. Las llamadas y visitas de la gestión manual no dependen de esta programación.
 
 > **Pendiente de validar:** el journey de Colpatria B2B (junio 2026) plantea bloqueo permanente del cupo y cobro jurídico desde el día 30 de mora, una escalada más corta que la definida arriba (jurídico entre el día 61 y 120+). Confirmar con el equipo cuál esquema queda vigente antes del próximo Comité de Cartera.
 
