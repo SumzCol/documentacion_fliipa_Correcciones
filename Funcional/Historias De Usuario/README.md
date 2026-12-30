@@ -210,7 +210,7 @@ Se recomienda cerrar estos puntos (crear los archivos de capítulo faltantes o c
 
 ## Conclusión general
 
-La revisión funcional v1.6 incorporó las 24 observaciones de negocio y el cotejo técnico agregó 8 historias nuevas y corrigió 11 comentarios desactualizados, para un total de **44 historias de usuario documentadas** (HU-001 a HU-044, sin contar los saltos de numeración de HU-016 al HU-021 original de v1.5 que ya fueron absorbidos en la renumeración). Se mantienen vigentes hallazgos técnicos de versiones anteriores que aún no están resueltos en código: el OTP comodín hardcodeado, el canal SMS simulado, y la ausencia de módulos de alivios, mora por buckets e IA conversacional en el repositorio revisado. Estos aspectos deben priorizarse junto con los hallazgos documentales de la sección anterior antes de llevar las historias pendientes a desarrollo.
+La revisión funcional v1.6 incorporó las 24 observaciones de negocio y el cotejo técnico agregó 8 historias nuevas y corrigió 11 comentarios desactualizados, para un total de **44 historias de usuario documentadas** (HU-001 a HU-044, sin contar los saltos de numeración de HU-016 al HU-021 original de v1.5 que ya fueron absorbidos en la renumeración). Se mantienen vigentes hallazgos técnicos de versiones anteriores que aún no están resueltos en código: el canal SMS simulado, y la ausencia de módulos de alivios, mora por buckets e IA conversacional en el repositorio revisado. Estos aspectos deben priorizarse junto con los hallazgos documentales de la sección anterior antes de llevar las historias pendientes a desarrollo.
 
 ## Fuentes consultadas
 
