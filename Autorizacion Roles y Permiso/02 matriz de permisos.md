@@ -57,6 +57,7 @@ Cada permiso es un *slug* (`PermissionSlug`) agrupado en dos familias: `core:*` 
 | Consultas a Experian (2 endpoints) | `product:consult-experian` |
 | Ver cuenta Druo (2 endpoints) | `product:view-druo` |
 | Ver documentos bancarios (2 endpoints) | `product:view-bank-docs` |
+| Ver documentos aportados en un checkout (2 endpoints, pendiente de despliegue) | `product:view-bank-docs` |
 
 ## Endpoints protegidos por rol elevado (`requireAdmin`, no por permiso granular)
 
